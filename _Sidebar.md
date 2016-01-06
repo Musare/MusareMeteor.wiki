@@ -1,8 +1,8 @@
-Website: 
+Website:  
 http://musare.com/
-Beta site: 
+Beta site:  
 http://beta.musare.com/
-Twitter: 
+Twitter:  
 https://twitter.com/musareapp
-Facebook: 
+Facebook:  
 https://www.facebook.com/MusareMusic
